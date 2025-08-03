@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Submission Result</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .header {
+      width: 100%;
+      background-color: #000;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .subtext {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #aaa;
+      text-align: center;
+    }
+
+    .content-box {
+      background: #fff;
+      padding: 30px;
+      margin-top: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .success-icon {
+      font-size: 40px;
+      color: #4CAF50;
+      margin-bottom: 10px;
+    }
+
+    .content-box h2 {
+      margin: 10px 0;
+      color: #222;
+    }
+
+    .content-box p {
+      color: #555;
+      font-size: 16px;
+    }
+
+    .back-button {
+      margin-top: 25px;
+      background-color: #000;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .back-button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Thank You for Submitting!</div>
+  <p class="subtext">We've received your details successfully.</p>
+
+  <div class="content-box">
+    <div class="success-icon">✅</div>
+
+    <h2>Thanks <%= name %>!</h2>
+    <p>We’ll verify your details and inform you through email: <strong><%= email %></strong></p>
+
+    <a href="/" class="back-button">Go Back to Form</a>
+  </div>
+
+</body>
+</html>
